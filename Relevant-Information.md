@@ -9,3 +9,6 @@ http://www.rjxhobby.com/Manual/RJX%20RACEWHOOP%20RACING.pdf
 
 Flight Controller  
 http://furiousfpv.com/product_info.php?products_id=205  
+
+Review  
+https://oscarliang.com/moskito70-micro-quad/  
